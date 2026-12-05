@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: vyralclipper-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.1-flash-lite
+      - key: WHISPER_MODEL
+        value: tiny
+      - key: WHISPER_COMPUTE_TYPE
+        value: int8
+      - key: ALLOWED_ORIGINS
+        value: https://vyralclipper.vercel.app,http://localhost:5173
