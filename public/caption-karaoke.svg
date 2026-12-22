@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="60%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="520" rx="28" fill="url(#bg3)"/>
+  <circle cx="180" cy="185" r="64" fill="#FDE68A"/>
+  <path d="M88 380 C88 282 272 282 272 380" fill="#0284C7"/>
+  <!-- Badge -->
+  <rect x="20" y="20" width="166" height="30" rx="15" fill="#10B981"/>
+  <text x="103" y="39" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">KARAOKE HIGHLIGHT</text>
+  <rect x="280" y="20" width="60" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.2"/>
+  <text x="310" y="39" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Free</text>
+  <!-- Caption Overlay -->
+  <text x="180" y="396" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="900" stroke="#0F172A" stroke-width="5" paint-order="stroke">
+    <tspan fill="#FACC15">ZERO COST </tspan>
+    <tspan fill="#FFFFFF">AI</tspan>
+  </text>
+  <text x="180" y="436" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="900" stroke="#0F172A" stroke-width="5" paint-order="stroke" fill="#FFFFFF">VIRAL CLIPS</text>
+  <text x="180" y="486" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">Word-by-word golden sync</text>
+</svg>

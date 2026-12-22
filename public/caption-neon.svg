@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#042F2E"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="360" height="520" rx="28" fill="url(#bg2)"/>
+  <circle cx="180" cy="185" r="64" fill="#FED7AA"/>
+  <path d="M88 380 C88 282 272 282 272 380" fill="#0D9488"/>
+  <!-- Badge -->
+  <rect x="20" y="20" width="124" height="30" rx="15" fill="#22D3EE"/>
+  <text x="82" y="39" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="800" fill="#0F172A">NEON GLOW</text>
+  <rect x="262" y="20" width="78" height="30" rx="15" fill="#4F46E5"/>
+  <text x="301" y="39" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Pro ₹299</text>
+  <!-- Caption Overlay -->
+  <text x="180" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="900" fill="#ECFEFF" stroke="#06B6D4" stroke-width="3" paint-order="stroke" filter="url(#glow)">GROW 10X</text>
+  <text x="180" y="438" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="900" fill="#22D3EE" filter="url(#glow)">ON SHORTS</text>
+  <text x="180" y="486" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#A5F3FC">Electric cyan glow outline</text>
+</svg>

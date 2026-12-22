@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <linearGradient id="screen16" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="screen9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="440" rx="28" fill="url(#bg)"/>
+
+  <!-- Left 16:9 Horizontal Video -->
+  <rect x="34" y="88" width="350" height="210" rx="20" fill="url(#screen16)" stroke="#FFFFFF" stroke-width="4"/>
+  <!-- Podcast background shapes -->
+  <rect x="54" y="108" width="310" height="170" rx="12" fill="#1E293B"/>
+  <circle cx="152" cy="184" r="32" fill="#334155"/>
+  <path d="M108 265 C108 228 196 228 196 265" fill="#475569"/>
+  <!-- Active Speaker + Face Track Box -->
+  <circle cx="268" cy="176" r="30" fill="#FDBA74"/>
+  <path d="M222 265 C222 222 314 222 314 265" fill="#6366F1"/>
+  <rect x="218" y="128" width="100" height="122" rx="12" fill="none" stroke="#38BDF8" stroke-width="3" stroke-dasharray="7 4"/>
+  <rect x="224" y="114" width="88" height="20" rx="10" fill="#0EA5E9"/>
+  <text x="268" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">FACE TRACK</text>
+
+  <!-- 16:9 Label -->
+  <rect x="34" y="314" width="160" height="30" rx="15" fill="#FFFFFF"/>
+  <text x="114" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">16:9 Long Video</text>
+
+  <!-- Center AI Arrow & Badges -->
+  <path d="M402 193 L472 193" stroke="url(#pill)" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="468,181 492,193 468,205" fill="#0EA5E9"/>
+  <rect x="394" y="140" width="104" height="30" rx="15" fill="url(#pill)"/>
+  <text x="446" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">AI Reframe</text>
+  <rect x="394" y="218" width="104" height="28" rx="14" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+  <text x="446" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#4338CA">-14 LUFS Voice</text>
+
+  <!-- Right 9:16 Vertical Phone Short -->
+  <rect x="524" y="30" width="222" height="380" rx="34" fill="#0F172A" stroke="#FFFFFF" stroke-width="6"/>
+  <rect x="536" y="42" width="198" height="356" rx="26" fill="url(#screen9)"/>
+  <!-- Notch -->
+  <rect x="605" y="50" width="60" height="10" rx="5" fill="#020617"/>
+  <!-- Centered Reframed Speaker -->
+  <circle cx="635" cy="175" r="44" fill="#FDBA74"/>
+  <path d="M565 315 C565 245 705 245 705 315" fill="#6366F1"/>
+  <!-- Top Badges inside phone -->
+  <rect x="550" y="74" width="114" height="24" rx="12" fill="url(#pill)"/>
+  <text x="607" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">94/100 VIRAL</text>
+  <rect x="670" y="74" width="50" height="24" rx="12" fill="#10B981"/>
+  <text x="695" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="800" fill="#FFFFFF">9:16</text>
+  <!-- Burned-in Caption Preview -->
+  <rect x="554" y="318" width="162" height="44" rx="12" fill="#020617" fill-opacity="0.72"/>
+  <text x="635" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="900" fill="#FACC15">THIS HOOK</text>
+  <text x="635" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="900" fill="#4ADE80">WENT VIRAL</text>
+</svg>
